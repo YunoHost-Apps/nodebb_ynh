@@ -7,7 +7,7 @@ name = "NodeBB"
 description.en = "Forum software built for the modern web"
 description.fr = "Logiciel de forum conçu pour le Web moderne"
 
-version = "4.17.3~ynh1"
+version = "4.17.4~ynh1"
 
 maintainers = []
 
@@ -54,8 +54,8 @@ ram.runtime = "750M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/NodeBB/NodeBB/archive/refs/tags/v4.17.3.tar.gz"
-    sha256 = "4af9b69fa7585404597ec89918e6079d363618b10e601d4206906a5b01ae9e7f"
+    url = "https://github.com/NodeBB/NodeBB/archive/refs/tags/v4.17.4.tar.gz"
+    sha256 = "7fe9a3e5c4aa957471bd90fb847b93ec919c112b70efcec7634d966c434b8115"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
